@@ -23,13 +23,13 @@
 		"irc": "irc://irc.freenode.net/wikidata"
 	},
 	"require": {
-		"php": ">=7.4",
+		"php": ">=8.3",
 		"data-values/data-values": "~3.0|~2.0|~1.0|~0.1",
 		"serialization/serialization": "~4.0|~3.0"
 	},
 	"require-dev": {
-		"mediawiki/mediawiki-codesniffer": "45.0.0",
-		"phpunit/phpunit": "~8.5"
+		"mediawiki/mediawiki-codesniffer": "^52",
+		"phpunit/phpunit": "~9.6"
 	},
 	"autoload": {
 		"psr-4": {
